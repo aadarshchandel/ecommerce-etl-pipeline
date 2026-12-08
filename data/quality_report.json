@@ -1,0 +1,52 @@
+[
+  {
+    "check": "not_null::dim_customers.customer_id",
+    "status": "PASS",
+    "details": "0 nulls"
+  },
+  {
+    "check": "not_null::dim_products.product_id",
+    "status": "PASS",
+    "details": "0 nulls"
+  },
+  {
+    "check": "not_null::fact_orders.order_id",
+    "status": "PASS",
+    "details": "0 nulls"
+  },
+  {
+    "check": "unique::dim_customers.customer_id",
+    "status": "PASS",
+    "details": "0 duplicates"
+  },
+  {
+    "check": "unique::dim_products.product_id",
+    "status": "PASS",
+    "details": "0 duplicates"
+  },
+  {
+    "check": "unique::fact_orders.order_id",
+    "status": "PASS",
+    "details": "0 duplicates"
+  },
+  {
+    "check": "positive::fact_orders.total_amount",
+    "status": "PASS",
+    "details": "0 negatives"
+  },
+  {
+    "check": "ref_integrity::fact_orders.customer_id\u2192dim_customers.customer_id",
+    "status": "PASS",
+    "details": "0 orphans"
+  },
+  {
+    "check": "ref_integrity::fact_orders.product_id\u2192dim_products.product_id",
+    "status": "PASS",
+    "details": "0 orphans"
+  },
+  {
+    "check": "row_count::fact_orders>= 100",
+    "status": "PASS",
+    "details": "497 rows"
+  }
+]

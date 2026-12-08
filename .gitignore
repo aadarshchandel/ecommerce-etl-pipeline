@@ -1,0 +1,20 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Generated ETL output
+data/processed/*.parquet
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
